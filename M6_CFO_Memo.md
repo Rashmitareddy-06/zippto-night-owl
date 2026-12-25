@@ -91,7 +91,7 @@ However, this result measures order activity only. It does not establish that fr
 4. **Evaluate free delivery carefully:** Compare incremental revenue against delivery costs and contribution margin before expanding the offer.
 5. **Track performance by hour:** Monitor profitability across individual night hours instead of treating all night hours as identical.
 6. **Protect profitable day operations:** Continue monitoring day performance while improving night economics.
- -**Explore a Shared Night Fulfilment Hub Model:** Evaluate combining nearby low-demand night stores into strategically located shared hubs that serve multiple areas. Estimate delivery time using distance, traffic and preparation time. Pilot this model to assess potential savings in store operating costs against additional rider costs, delivery time, cancellations and customer satisfaction before wider implementation.
+7. **Explore a Shared Night Fulfilment Hub Model:** Evaluate combining nearby low-demand night stores into strategically located shared hubs that serve multiple areas. Estimate delivery time using distance, traffic and preparation time. Pilot this model to assess potential savings in store operating costs against additional rider costs, delivery time, cancellations and customer satisfaction before wider implementation.
 ## 5. Risks and Limitations
 
 - The analysis uses cleaned delivered orders and separately linked refund records.

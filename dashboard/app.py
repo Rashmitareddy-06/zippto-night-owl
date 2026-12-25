@@ -18,7 +18,7 @@ st.caption("Business Performance Dashboard | M1 to M4 Analysis")
 
 # ---------------- LOAD REPORTS ----------------
 BASE_DIR = Path(__file__).resolve().parent.parent
-REPORT_DIR = BASE_DIR / "reports"
+REPORT_DIR = BASE_DIR 
 
 @st.cache_data
 def load_data(filename):

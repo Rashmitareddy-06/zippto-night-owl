@@ -75,19 +75,17 @@ def format_inr_compact(value: float) -> str:
 print("DEBUG BASE_DIR:", BASE_DIR)
 print("DEBUG BASE_DIR exists:", BASE_DIR.exists())
 print("DEBUG ROOT FILES:", [p.name for p in BASE_DIR.iterdir()])
-
-
 def load_reports() -> dict[str, pd.DataFrame]:
-    """Load all existing CSV reports from reports/."""
     return {
         "city": pd.read_csv(BASE_DIR / "city_wise_final.csv"),
-        "hour": pd.read_csv(REPORT_DIR / "hour_wise_final.csv"),
-        "night_day": pd.read_csv(REPORT_DIR / "night_vs_day_final.csv"),
-        "night_day_pre_refund": pd.read_csv(REPORT_DIR / "night_vs_day_profitability.csv"),
-        "experiment": pd.read_csv(REPORT_DIR / "m4_experiment_results.csv"),
-        "gmv": pd.read_csv(REPORT_DIR / "m3_q2_net_gmv_by_city.csv"),
-        "contribution": pd.read_csv(REPORT_DIR / "m3_q7_night_contribution_by_city.csv"),
+        "hour": pd.read_csv(BASE_DIR / "hour_wise_final.csv"),
+        "night_day": pd.read_csv(BASE_DIR / "night_vs_day_final.csv"),
+        "night_day_pre_refund": pd.read_csv(BASE_DIR / "night_vs_day_profitability.csv"),
+        "experiment": pd.read_csv(BASE_DIR / "m4_experiment_results.csv"),
+        "gmv": pd.read_csv(BASE_DIR / "m3_q2_net_gmv_by_city.csv"),
+        "contribution": pd.read_csv(BASE_DIR / "m3_q7_night_contribution_by_city.csv"),
     }
+
 
 
 def load_cost_config() -> dict[str, Any]:

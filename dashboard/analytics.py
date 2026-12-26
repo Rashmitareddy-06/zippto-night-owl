@@ -16,7 +16,7 @@ import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 REPORT_DIR = BASE_DIR / "reports"
-DATA_DIR = BASE_DIR / "data"
+DATA_DIR = BASE_DIR 
 NIGHT_LAUNCH_DATE = pd.Timestamp("2026-09-28").date()
 ALL_HOURS = list(range(24))
 NIGHT_HOURS = [0, 1, 2, 3]  # 00:00 inclusive to 04:00 exclusive (IST)
@@ -118,7 +118,7 @@ def load_operational_data() -> dict[str, Any]:
         "refund_revenue_impact",
         "adjusted_order_profit",
     ]
-    orders = pd.read_csv(DATA_DIR / "final_unit_economics_with_refunds.csv", usecols=order_cols)
+    orders = pd.read_csv(DATA_DIR / "final_unit_economics_with_refunds.csv.gz",  compression="gzip", usecols=order_cols)
     orders["order_date"] = pd.to_datetime(orders["order_date"]).dt.date
     orders["on_time"] = orders["delivered_minutes"] <= orders["promised_minutes"]
     orders["variable_contribution"] = (

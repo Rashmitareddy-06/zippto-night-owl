@@ -72,6 +72,10 @@ def format_inr_compact(value: float) -> str:
         return f"{sign}₹{abs_val / 1e3:.1f} K"
     return f"{sign}₹{abs_val:.0f}"
 
+print("DEBUG BASE_DIR:", BASE_DIR)
+print("DEBUG BASE_DIR exists:", BASE_DIR.exists())
+print("DEBUG ROOT FILES:", [p.name for p in BASE_DIR.iterdir()])
+
 
 def load_reports() -> dict[str, pd.DataFrame]:
     """Load all existing CSV reports from reports/."""

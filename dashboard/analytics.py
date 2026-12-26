@@ -76,7 +76,7 @@ def format_inr_compact(value: float) -> str:
 def load_reports() -> dict[str, pd.DataFrame]:
     """Load all existing CSV reports from reports/."""
     return {
-        "city": pd.read_csv(REPORT_DIR / "city_wise_final.csv"),
+        "city": pd.read_csv(BASE_DIR / "city_wise_final.csv"),
         "hour": pd.read_csv(REPORT_DIR / "hour_wise_final.csv"),
         "night_day": pd.read_csv(REPORT_DIR / "night_vs_day_final.csv"),
         "night_day_pre_refund": pd.read_csv(REPORT_DIR / "night_vs_day_profitability.csv"),
